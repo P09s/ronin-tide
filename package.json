@@ -1,0 +1,1 @@
+{ "name": "ronin-tide", "private": true, "type": "module", "scripts": { "test": "node --test", "icons": "node scripts/build-icons.mjs", "backgrounds": "node scripts/build-backgrounds.mjs", "art": "node scripts/build-backgrounds.mjs art", "screenshots": "node scripts/build-backgrounds.mjs screenshots" } }

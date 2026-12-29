@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en" data-mood="night" data-outfit="water" data-opening>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ronin Tide</title>
+<link rel="stylesheet" href="./panel.css">
+<script type="module" src="./panel.js"></script>
+</head>
+<body>
+<div id="stage" aria-hidden="true">
+  <svg id="land" viewBox="0 0 360 720" preserveAspectRatio="xMidYMax slice">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop class="s0" offset="0"/><stop class="s1" offset=".42"/><stop class="s2" offset=".74"/>
+      </linearGradient>
+      <radialGradient id="halo"><stop class="h" offset=".25" stop-opacity=".5"/><stop class="h" offset="1" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect x="-600" y="-600" width="1560" height="1400" fill="url(#sky)"/>
+    <g id="stars"></g>
+    <g id="moon"><circle cx="212" cy="318" r="170" fill="url(#halo)"/><circle class="disc" cx="212" cy="318" r="78"/>
+      <path class="crater" d="M176 290q18-14 32 0q-6 14-24 12zM226 342q18-8 26 4q-10 12-26 6zM202 362q10-4 14 4q-8 6-14-4z"/></g>
+    <g id="sun"><circle cx="196" cy="368" r="260" fill="url(#halo)"/><circle class="disc" cx="196" cy="368" r="88"/></g>
+    <g class="cloud slow"><path d="M-60 300h120q14 0 14-9t-14-9h-30q-12 0-12-8t12-8h70q12 0 12-8t-12-8H-60zM250 372h170v-44h-70q-12 0-12 8t12 8h20q12 0 12 9t-12 9h-120q-10 0-10 5t10 5z"/></g>
+    <g class="cloud"><path d="M-60 432h190q12 0 12-7t-12-7H70q-12 0-12-8t12-8h36q12 0 12-7t-12-7H-60z"/></g>
+    <path class="far" d="M-600 500L-300 440L-120 486L-30 436L40 470L112 396L132 408L150 398L236 474L300 440L384 492L560 430L960 500V730H-600z"/>
+    <path class="snow" d="M112 396L132 408L150 398L176 421L160 418L148 430L134 416L118 432L106 418L90 419z"/>
+    <path class="mid" d="M-600 540L-200 508L-60 530L20 496L96 528L190 508L270 534L340 498L420 530L700 506L960 540V730H-600z"/>
+    <rect class="lake" x="-600" y="560" width="1560" height="200"/>
+    <g class="glint"><path d="M150 574h120M176 586h84M130 598h70M214 600h66M160 614h110M-40 580h60M-70 604h90M310 588h80M300 612h110"/></g>
+  </svg>
+  <canvas id="behind"></canvas>
+  <svg id="figure" viewBox="0 0 320 420" overflow="visible">
+    <defs>
+      <pattern id="waves" width="20" height="10" patternUnits="userSpaceOnUse">
+        <g fill="none" stroke="#e8f3f5" stroke-width="1.100">
+          <path d="M0 10a10 10 0 0 1 20 0M4 10a6 6 0 0 1 12 0M7.500 10a2.500 2.500 0 0 1 5 0M-10 5a10 10 0 0 1 20 0M-6 5a6 6 0 0 1 12 0M10 5a10 10 0 0 1 20 0M14 5a6 6 0 0 1 12 0" opacity=".9"/>
+        </g>
+      </pattern>
+      <pattern id="steam" width="14" height="22" patternUnits="userSpaceOnUse">
+        <path fill="none" stroke="#ff9a4d" stroke-width="1.300" d="M3 0q5 5.500 0 11t0 11M11 0q-5 5.500 0 11t0 11"/><circle cx="7" cy="5.500" r=".9" fill="#ffd27a"/><circle cx="0" cy="16.500" r=".9" fill="#ffd27a"/><circle cx="14" cy="16.500" r=".9" fill="#ffd27a"/>
+      </pattern>
+      <pattern id="blossoms" width="18" height="18" patternUnits="userSpaceOnUse">
+        <g fill="#fdf8ff"><path id="floret" d="M5 1.500q2.200 1.700 0 3.500q-2.200-1.800 0-3.500zM5 5q2.200 1.700 0 3.500q-2.200-1.800 0-3.500zM1.500 5q1.700-2.200 3.500 0q-1.800 2.200-3.500 0zM5 5q1.700-2.200 3.500 0q-1.800 2.200-3.500 0z"/><use href="#floret" x="9" y="9"/></g><g fill="#5b4596"><circle cx="5" cy="5" r=".9"/><circle cx="14" cy="14" r=".9"/></g>
+      </pattern>
+      <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="0" y1="236" x2="0" y2="300"><stop stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient>
+      <mask id="hem" maskUnits="userSpaceOnUse" x="-50" y="100" width="450" height="300"><rect x="-50" y="100" width="450" height="300" fill="url(#fade)"/></mask>
+      <linearGradient id="steel" gradientUnits="userSpaceOnUse" x1="42" y1="298" x2="50" y2="303"><stop offset=".5" stop-color="#f7fbfc"/><stop offset=".5" stop-color="#a9c0cf"/></linearGradient>
+      <filter id="glow" x="-150%" y="-60%" width="400%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+      <filter id="glowWide" x="-300%" y="-60%" width="700%" height="220%"><feGaussianBlur stdDeviation="13"/></filter>
+    </defs>
+    <path class="ledge" d="M-900 408L-300 392L-60 384L-20 372L30 368L72 371L120 366L240 367L286 373L330 370L372 384L700 398L1300 410V900H-900z"/>
+    <path class="ledgeLit" d="M-60 384L-20 372L30 368L72 371L120 366L240 367L286 373L330 370L372 384L322 378L282 382L236 374L124 374L70 380L28 376L-16 382z"/>
+    <path class="crack" d="M40 396l22 12 6 20M210 392l-14 16 10 18M290 400l18 10"/>
+    <g class="grass"><path d="M-6 374q-2-16-10-24q12 8 14 23q2-14 10-20q-6 10-6 21zM296 374q0-18-8-30q12 12 13 28q4-14 12-18q-7 9-8 20zM262 372q0-10-6-16q9 6 10 16z"/></g>
+
+    <g class="ink">
+      <g id="tail"></g>
+      <path id="coatBack" class="coatDark"/>
+      <path class="hakama" d="M142 220L206 220L234 354L186 359L175 276L160 359L110 354z"/>
+      <path class="hakamaShade" d="M175 232L206 224L234 354L186 359L175 276z"/>
+      <path class="fold" d="M154 230L132 354M165 232L148 356M188 230L206 356M198 228L222 354"/>
+      <path class="tabi" d="M120 355L154 358Q157 367 152 369L112 369Q110 361 120 355zM191 358L226 355Q238 361 237 369L196 369Q190 366 191 358z"/>
+      <path class="strap" d="M110 370.500H154M194 370.500H239M124 357L132 368M214 357L206 368"/>
+      <path class="kimono" d="M152 140L198 140L207 222L141 222z"/>
+      <path class="kimonoShade" d="M182 140L198 140L207 222L180 222Q190 176 182 140z"/>
+      <path class="fold" d="M154 142L180 196M196 142L166 208"/>
+      <path class="obi" d="M141 206Q174 213 207 206L209 224Q174 232 139 224z"/>
+      <path class="obiLine" d="M140 215Q174 222 208 215"/>
+      <path class="coat" id="coatLeft"/><path class="waves" id="wavesLeft"/>
+      <path class="coat" id="coatRight"/><path class="waves" id="wavesRight"/>
+      <path class="coatShade" d="M158 146Q158 176 150 212L141 300Q139 240 146 196Q150 168 150 142zM196 146L203 200Q205 260 210 312Q220 250 208 190z"/>
+      <path class="saya" d="M204 214L292 262"/><path class="sayaTip" d="M222 224L230 228.500M286 259L292 262"/>
+      <path class="coat" d="M222 149C240 155 250 172 254 194L263 244Q247 262 227 256L216 204z"/>
+      <path class="coatShade" d="M227 256Q247 262 263 244L260 230Q244 246 224 240z"/>
+      <path class="fold" d="M228 170Q238 200 236 240M246 190Q250 214 250 236"/>
+      <path class="coat" d="M136 147C116 151 105 166 99 186L78 212Q75 226 88 233L116 253Q132 234 140 200z"/>
+      <path class="coatShade" d="M88 233L116 253Q132 234 140 200Q130 214 120 226Q108 236 92 224z"/>
+      <path class="fold" d="M122 164Q112 190 100 212M132 178Q126 204 112 230"/>
+    </g>
+
+    <g id="sword">
+      <path class="bladeGlow wide" filter="url(#glowWide)" d="M80 243Q43 302 13 361"/>
+      <path class="bladeGlow" filter="url(#glow)" d="M80 243Q43 302 13 361"/>
+      <path d="M76.500 241Q38 300 12 362Q24 353 30 343Q56 296 83.500 245z" fill="url(#steel)" stroke="#0a1226" stroke-width="1.200" stroke-linejoin="round"/>
+      <path class="bladeHeat" d="M78 244Q41 301 15 357Q44 304 82 246z"/>
+      <path class="grip" d="M80 243L101 207"/><path class="gripWrap" d="M80 243L101 207"/>
+      <ellipse cx="80" cy="243" rx="10" ry="3.600" transform="rotate(30 80 243)" fill="#dba640" stroke="#0a1226" stroke-width="1.300"/>
+      <path class="skin" d="M82 221Q88 215 96 220L99 228Q96 236 88 236Q81 233 81 228z"/>
+      <path class="fold thin" d="M84 226L93 230M86 222L96 226"/>
+    </g>
+
+    <g class="ink">
+      <g id="scarfTail"></g>
+      <ellipse cx="177" cy="90" rx="57" ry="9" class="hatUnder"/>
+      <path class="hairBack" d="M154 88L150 118L160 126L190 126L201 116L198 88z"/>
+      <path class="skin" d="M158 90L159 107Q165 119 174 123Q185 119 191 107L193 90z"/>
+      <path class="skinShade" d="M158 90L193 90L192 104Q176 109 159 106z"/>
+      <path class="eye" d="M163 104L170 105.500M180 105.500L187 103.500"/>
+      <path class="fold thin" d="M175 107L173.500 111L175.500 111.500M171 116Q175 117.500 179 116"/>
+      <path class="hair" d="M155 88L148 128L156 116L158 124L163 94zM189 90L193 122L197 113L202 132L202 104L198 88z"/>
+      <path class="scarf" d="M147 122Q174 138 203 119Q211 131 203 143Q176 158 149 145Q141 133 147 122z"/>
+      <path class="scarfShade" d="M149 145Q176 158 203 143Q207 137 206 130Q178 147 145 134Q145 140 149 145z"/>
+      <path class="fold thin" d="M152 129Q176 142 200 126M156 138Q176 146 194 138"/>
+      <path class="hat" d="M117 88C138 70 160 50 174 40Q178 37 182 40C198 51 220 69 238 84C214 101 146 105 117 88z"/>
+      <path class="hatShade" d="M182 40C198 51 220 69 238 84C224 94 200 98 178 98.500Q196 70 178 38z"/>
+      <path class="weave" d="M178 39L136 93M178 39L158 97M178 39L181 98.500M178 39L204 96M178 39L223 91M160 53Q179 60 197 52M143 67Q180 80 214 65M128 79Q180 94 228 76"/>
+    </g>
+  </svg>
+  <canvas id="front"></canvas>
+  <svg id="wisteria" class="wisteria" viewBox="0 0 360 260" preserveAspectRatio="xMidYMin slice"></svg>
+</div>
+
+<main>
+  <svg class="defs" aria-hidden="true">
+    <radialGradient id="paper-work" cx=".5" cy=".6" r=".65"><stop stop-color="#e4fdf8"/><stop offset=".55" stop-color="#7fdbe2"/><stop offset="1" stop-color="#2b8fb0"/></radialGradient>
+    <radialGradient id="paper-need" cx=".5" cy=".62" r=".65"><stop stop-color="#fff0b8"/><stop offset=".45" stop-color="#ff9a4d"/><stop offset="1" stop-color="#dc3516"/></radialGradient>
+    <radialGradient id="paper-done" cx=".5" cy=".6" r=".65"><stop stop-color="#fff8dc"/><stop offset=".55" stop-color="#f6d58c"/><stop offset="1" stop-color="#cf9440"/></radialGradient>
+    <clipPath id="lantern-body"><path d="M13 9Q3 16 3 28T13 47H35Q45 40 45 28T35 9z"/></clipPath>
+  </svg>
+  <header>
+    <svg class="beam" viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true"><path class="wood" d="M0 0H100V60Q50 48 0 60z"/><path class="edge" d="M0 60Q50 48 100 60"/></svg>
+    <h1 id="headline" aria-live="polite">All quiet</h1>
+    <p id="earlier"></p>
+    <button id="pick" type="button" aria-expanded="false" aria-controls="scenes" aria-label="Change scene" title="Change scene"><i class="swatch"></i></button>
+  </header>
+  <fieldset id="scenes" hidden>
+    <legend class="quiet">Scene</legend>
+    <label title="Follow your agents"><input type="radio" name="scene" value="auto" checked><i class="swatch"></i>Auto</label>
+    <label><input type="radio" name="scene" value="night"><i class="swatch"></i>Quiet</label>
+    <label><input type="radio" name="scene" value="tide"><i class="swatch"></i>Work</label>
+    <label><input type="radio" name="scene" value="ember"><i class="swatch"></i>Alert</label>
+    <label><input type="radio" name="scene" value="dawn"><i class="swatch"></i>Done</label>
+  </fieldset>
+  <ul id="agents"></ul>
+  <p id="note">Start an agent here to light a lantern.</p>
+</main>
+</body>
+</html>

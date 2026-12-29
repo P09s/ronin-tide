@@ -1,0 +1,183 @@
+:root {
+  --ink: #0a1226;
+  --s0: #0a1533; --s1: #1a3566; --s2: #5b86a8;
+  --disc: #f3ecd2; --halo: #bcd8ef; --far: #31557f; --mid: #1c375e; --lake: #17304f;
+  --ledge: #0b152b; --lit: #29456b; --cloud: #a9c6d8; --rim: #a9dcf0; --blossom: #a99bdc;
+  --heat: 0; --glow: 0.250; --glowColor: #a9dcf0;
+}
+[data-mood='tide'] {
+  --s0: #052338; --s1: #0b5068; --s2: #78bdb6; --halo: #c8f1e6; --far: #267086; --mid: #12495f; --lake: #0d3d55;
+  --ledge: #061a2a; --lit: #24647a; --cloud: #b5dfd9; --rim: #8ff0ee; --blossom: #93a5e0; --glow: 0.700; --glowColor: #6fe6f2;
+}
+[data-mood='ember'] {
+  --s0: #1d0d27; --s1: #641e36; --s2: #db6a45; --disc: #ffd6a0; --halo: #ff9a62; --far: #6d2b41; --mid: #40182f; --lake: #35142b;
+  --ledge: #170a1b; --lit: #7c3037; --cloud: #e89a74; --rim: #ff7a4a; --blossom: #a56a94; --heat: 0.900; --glow: 1; --glowColor: #ff3d17;
+}
+[data-mood='dawn'] {
+  --s0: #4a6fa8; --s1: #f0a48f; --s2: #ffe0a6; --disc: #fff4cf; --halo: #ffe9b0; --far: #7f7ba3; --mid: #4d5a86; --lake: #c98f8d;
+  --ledge: #202a4a; --lit: #c98a73; --cloud: #ffe9d2; --rim: #ffe2a0; --blossom: #c9a6e0; --glow: 0.400; --glowColor: #fff0c0;
+}
+/* Outfits: one per theme. Status colours on the lanterns never change. */
+:root {
+  --coat: #27488c; --coatDark: #14264f; --coatShade: #1a3268; --hem: url(#waves); --hakama: #2b3347; --hakamaShade: #1d2436;
+  --obi: #dba640; --obiLine: #9c6a22; --scarf: #cfe6ea; --scarfFar: #9cbfce; --scarfShade: #8fb2c4;
+}
+[data-outfit='flame'] {
+  --coat: #332a2d; --coatDark: #1a1416; --coatShade: #221b1d; --hem: url(#steam); --hakama: #57302a; --hakamaShade: #3f211e;
+  --obi: #e8823a; --obiLine: #96441a; --scarf: #d9532f; --scarfFar: #a83a22; --scarfShade: #9c3420;
+}
+[data-outfit='wisteria'] {
+  --coat: #9a86d0; --coatDark: #5b4a92; --coatShade: #7b67b6; --hem: url(#blossoms); --hakama: #463a6e; --hakamaShade: #342a55;
+  --obi: #f0c9d8; --obiLine: #b87f9b; --scarf: #fbf6ff; --scarfFar: #d9cdec; --scarfShade: #c8b9e2;
+}
+[data-outfit='flame'][data-mood='night'] {
+  --s0: #120d12; --s1: #33222a; --s2: #8a5644; --disc: #ffdfb2; --halo: #f0b184; --far: #53373a; --mid: #33232a; --lake: #281b21;
+  --ledge: #120c0f; --lit: #5f3f36; --cloud: #c79478; --rim: #ffc08a; --blossom: #b4573a; --glowColor: #ffc08a;
+}
+[data-outfit='flame'][data-mood='tide'] {
+  --s0: #1c120c; --s1: #6a4012; --s2: #eab352; --disc: #fff0bf; --halo: #ffd980; --far: #86592a; --mid: #4c3018; --lake: #3b2513;
+  --ledge: #170e08; --lit: #966028; --cloud: #ffdc9a; --rim: #ffd36a; --blossom: #cc7a35; --glowColor: #ffc04d;
+}
+[data-outfit='flame'][data-mood='ember'] { --s0: #16070f; --s1: #5d1026; --s2: #c2323a; --disc: #ffc2a0; --halo: #ff6f5a; --far: #651a2c; --mid: #390f1e; --lake: #2d0c18; --blossom: #8c3a4a; }
+[data-outfit='wisteria'][data-mood='night'] {
+  --s0: #54489a; --s1: #9484cc; --s2: #e2cfec; --disc: #fffaf0; --halo: #f7ecff; --far: #8f83c2; --mid: #6a5da3; --lake: #7f74b5;
+  --ledge: #3a2f63; --lit: #a596d6; --cloud: #f5ebfb; --rim: #f0dcff; --blossom: #c9aeee; --glowColor: #f3e6ff;
+}
+[data-outfit='wisteria'][data-mood='tide'] {
+  --s0: #5a62b4; --s1: #a3a8e4; --s2: #f3def0; --disc: #fffaf4; --halo: #ffeefb; --far: #8d97d2; --mid: #6b70b4; --lake: #848bc9;
+  --ledge: #353465; --lit: #a9b0e6; --cloud: #ffffff; --rim: #ffd9f2; --blossom: #d6b4f0; --glowColor: #ffc9ee;
+}
+[data-outfit='wisteria'][data-mood='ember'] { --s0: #45205c; --s1: #a83e68; --s2: #f59a74; --far: #8a3a66; --mid: #5c2850; --lake: #6a2f52; --ledge: #2b1436; --lit: #b25a68; --blossom: #c78fc4; }
+[data-outfit='wisteria'][data-mood='dawn'] { --s0: #8a86d0; --s1: #f5b3bd; --s2: #ffe9bd; --far: #a08fc4; --mid: #786ca8; --lake: #d3a2b4; --ledge: #41386a; --lit: #d9a5a5; }
+
+/* The panel opens already dressed; only later changes fade. */
+[data-opening] * { transition: none !important; }
+
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; overflow: hidden; background: #0a1533; }
+#stage, #stage > * { position: absolute; }
+#stage { inset: 0; overflow: hidden; }
+#land, canvas { inset: 0; width: 100%; height: 100%; }
+canvas { pointer-events: none; }
+#wisteria { top: 0; left: 0; width: 100%; height: 34%; overflow: visible; }
+
+#land *, #figure *, .wisteria * { transition: fill 1.200s, stroke 1.200s, stop-color 1.200s, opacity 1.200s; }
+.s0 { stop-color: var(--s0); } .s1 { stop-color: var(--s1); } .s2 { stop-color: var(--s2); } .h { stop-color: var(--halo); }
+.disc { fill: var(--disc); } .crater { fill: var(--halo); opacity: .35; }
+#land #moon, #land #sun { transition: transform 1.600s cubic-bezier(.2, .8, .2, 1), opacity 1.200s; }
+#sun { opacity: 0; transform: translateY(150px); }
+[data-mood='dawn'] #sun { opacity: 1; transform: none; }
+[data-mood='dawn'] #moon { opacity: 0; transform: translateY(-60px); }
+#stars { fill: #eaf3ff; opacity: .85; } [data-mood='dawn'] #stars { opacity: 0; } [data-mood='ember'] #stars { opacity: .3; }
+.cloud { fill: var(--cloud); opacity: .32; animation: drift 46s ease-in-out infinite alternate; }
+.cloud.slow { animation-duration: 70s; animation-direction: alternate-reverse; }
+@keyframes drift { from { transform: translateX(-16px); } to { transform: translateX(22px); } }
+.far { fill: var(--far); } .mid { fill: var(--mid); } .lake { fill: var(--lake); } .snow { fill: var(--disc); opacity: .75; }
+.glint { stroke: var(--disc); stroke-width: 2.200; stroke-linecap: round; opacity: .42; }
+.ledge { fill: var(--ledge); } .ledgeLit { fill: var(--lit); } .grass { fill: var(--ledge); } .crack { fill: none; stroke: var(--lit); stroke-width: 1.500; opacity: .6; }
+
+.ink > path, .ink > g > path, .ink > ellipse { stroke: var(--ink); stroke-width: 1.700; stroke-linejoin: round; stroke-linecap: round; }
+.coat { fill: var(--coat); } .coatDark { fill: var(--coatDark); } .ink > .coatShade { fill: var(--coatShade); stroke: none; }
+.ink > .waves { fill: var(--hem); mask: url(#hem); stroke: none; }
+.hakama { fill: var(--hakama); } .ink > .hakamaShade { fill: var(--hakamaShade); stroke: none; }
+.kimono { fill: #dde6ea; } .ink > .kimonoShade { fill: #a9bccb; stroke: none; }
+.obi { fill: var(--obi); } .ink > .obiLine { fill: none; stroke: var(--obiLine); stroke-width: 2; }
+.tabi { fill: #eef2f2; } .ink > .strap { fill: none; stroke: #7a4a2a; stroke-width: 3; }
+.ink > .fold, .fold { fill: none; stroke: var(--ink); stroke-width: 1.100; opacity: .7; stroke-linecap: round; } .ink > .thin, .thin { stroke-width: .9; }
+.ink > .saya { fill: none; stroke: #101a30; stroke-width: 8; } .ink > .sayaTip { fill: none; stroke: #dba640; stroke-width: 7; stroke-linecap: butt; }
+.skin { fill: #f0cdb0; stroke: var(--ink); stroke-width: 1.300; } .ink > .skinShade { fill: #8a6a78; stroke: none; opacity: .85; }
+.hair, .hairTail { fill: #e9eef5; } .hairTail.b { fill: #b9c7db; } .hairBack { fill: #9fb0c8; }
+.ink > .eye { fill: none; stroke: var(--rim); stroke-width: 2.200; }
+.scarf, .scarfTail { fill: var(--scarf); } .ink > .scarfShade { fill: var(--scarfShade); stroke: none; } .scarfTail.b { fill: var(--scarfFar); }
+.hat { fill: #d9b36c; } .ink > .hatShade { fill: #a9803f; stroke: none; } .hatUnder { fill: #4a3426; }
+.ink > .weave { fill: none; stroke: #7a5526; stroke-width: .9; opacity: .75; }
+.grip { stroke: var(--ink); stroke-width: 8.500; stroke-linecap: round; } .gripWrap { stroke: #dfe7ec; stroke-width: 5; stroke-dasharray: 3.500 2.200; }
+.bladeGlow { fill: none; stroke: var(--glowColor); stroke-width: 9; stroke-linecap: round; opacity: var(--glow); }
+.bladeGlow.wide { stroke-width: 18; opacity: calc(var(--glow) * .6); }
+.bladeHeat { fill: #ff5a2a; opacity: var(--heat); }
+[data-mood='ember'] #sword .wide { animation: pulse 2.400s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: .95; } }
+.wisteria path { fill: none; stroke: #1a1730; stroke-width: 5; stroke-linecap: round; } .wisteria ellipse { fill: var(--blossom); }
+.wisteria .pale { opacity: .6; } .wisteria g { transform-box: fill-box; transform-origin: 50% 0; animation: sway 6s ease-in-out infinite alternate; }
+@keyframes sway { from { transform: rotate(-2.500deg); } to { transform: rotate(3deg); } }
+
+/* Status hangs in the scene: a lacquer beam, and one paper lantern with a name slip per agent. */
+:root { --panel: #0f1b3a; --text: #f2f6fb; --soft: #b4c3da; --gold: #d9a94f; --paper: #f7eed9; --inkText: #1b2140; --inkSoft: #5c5668; --inkNeed: #ab2a12; }
+[data-mood='tide'] { --panel: #08293b; } [data-mood='ember'] { --panel: #2a1024; } [data-mood='dawn'] { --panel: #2b2b52; }
+[data-outfit='flame'] { --panel: #1d1514; --soft: #cdb8ab; --gold: #e8823a; }
+[data-outfit='wisteria'] { --panel: #f3edfb; --text: #2b2444; --soft: #5f5679; --gold: #8d72cc; }
+main { position: relative; isolation: isolate; color: var(--text); font: 13px/1.350 system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+.defs { position: absolute; width: 0; height: 0; }
+[hidden], ul:empty { display: none !important; }
+.quiet { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+header { position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; column-gap: 10px; min-height: 54px; padding: 7px 48px 12px 16px; }
+header > :not(.beam) { position: relative; }
+.beam { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 5px 7px rgb(0 0 0 / .35)); }
+.wood { fill: var(--panel); transition: fill 1.200s; } .edge { fill: none; stroke: var(--gold); stroke-width: 2; vector-effect: non-scaling-stroke; }
+h1 { margin: 0; font: 600 19px/1.250 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif JP', Georgia, serif; }
+#earlier { margin: 3px 0 0; color: var(--soft); font-size: 12px; } #earlier:empty { display: none; }
+
+.swatch { display: block; width: 18px; height: 18px; border-radius: 50%; box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 28%, transparent); background: linear-gradient(120deg, #24457c 0 48%, #f0ca7e 52%); }
+[data-scene='night'] #pick .swatch, [value='night'] + .swatch { background: radial-gradient(circle at 64% 36%, #f3ecd2 0 26%, #24457c 29%); }
+[data-scene='tide'] #pick .swatch, [value='tide'] + .swatch { background: linear-gradient(165deg, #a7e6ea 0 34%, #2f92c8 36% 62%, #0f3f6b 64%); }
+[data-outfit='flame'][data-scene='tide'] #pick .swatch, [data-outfit='flame'] [value='tide'] + .swatch { background: linear-gradient(165deg, #fff0a8 0 34%, #ffab38 36% 62%, #a8430f 64%); }
+[data-outfit='wisteria'][data-scene='tide'] #pick .swatch, [data-outfit='wisteria'] [value='tide'] + .swatch { background: linear-gradient(165deg, #fff3fc 0 34%, #d3a4e6 36% 62%, #6c56b0 64%); }
+[data-scene='ember'] #pick .swatch, [value='ember'] + .swatch { background: linear-gradient(135deg, #521a34 0 40%, #ff6a3d 42% 58%, #521a34 60%); }
+[data-scene='dawn'] #pick .swatch, [value='dawn'] + .swatch { background: radial-gradient(circle at 50% 78%, #fff4cf 0 34%, #f0a48f 37%); }
+#pick { position: relative; color: inherit; flex: none;  display: grid; place-items: center; width: 30px; height: 30px; padding: 0; background: none; border: 0; border-radius: 50%; cursor: pointer; transition: background-color .15s, scale .15s; }
+#pick::after { content: ''; position: absolute; inset: -5px; }
+#pick:hover, #pick[aria-expanded='true'] { background: color-mix(in srgb, currentColor 13%, transparent); } #pick:active { scale: .94; }
+#pick:focus-visible, ul:focus-visible, input:focus-visible + .swatch { outline: 2px solid var(--text); outline-offset: 2px; }
+#scenes { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(5, 1fr); width: min(380px, 100% - 20px); margin: 8px auto 4px; padding: 5px; border: 0; border-radius: 9px; background: var(--panel); box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 12%, transparent); animation: open .18s ease-out; }
+@keyframes open { from { opacity: 0; transform: translateY(-4px); } }
+#scenes label { position: relative; display: grid; justify-items: center; gap: 5px; padding: 7px 0 6px; border-radius: 7px; color: var(--soft); font-size: 11px; cursor: pointer; transition: background-color .15s, color .15s; }
+#scenes label:hover { color: var(--text); } #scenes label:has(:checked) { color: var(--text); background: color-mix(in srgb, currentColor 13%, transparent); }
+#scenes input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; } #scenes .swatch { width: 22px; height: 22px; }
+
+header > #pick { position: absolute; top: 9px; right: 12px; }
+
+ul { display: grid; grid-template-columns: repeat(min(var(--count, 1), var(--most, 4)), minmax(0, 92px)); justify-content: center; align-items: start; gap: 0 5px; max-height: 42vh; margin: -8px 0 0; padding: 0 8px 22px; mask: linear-gradient(#000 calc(100% - 20px), transparent); overflow: hidden auto; list-style: none; scrollbar-width: none; }
+li { position: relative; padding-top: 24px; transform: rotate(var(--swing, 0deg)); transform-origin: 50% 0; }
+li:nth-child(even) { padding-top: 38px; } li:nth-child(4n + 3) { padding-top: 29px; }
+/* Runs up behind the row above (earlier lanterns stack higher) to the beam, where the list clips it. */
+li::before { content: ''; position: absolute; z-index: -1; bottom: calc(100% - 42px); left: calc(50% - .75px); width: 1.500px; height: 170px; background: #14162c; }
+.lantern { position: relative; display: block; width: 48px; height: 64px; margin: 0 auto; overflow: visible; }
+.lantern .shell { fill: var(--fill); stroke: #14162c; stroke-width: 1.600; } .lantern .cap { fill: #14162c; } .lantern .trim { fill: var(--gold); }
+.lantern .rib { fill: none; stroke: #14162c; stroke-width: .8; opacity: .32; } .lantern .tassel { fill: none; stroke: #14162c; stroke-width: 1.500; }
+.lantern .mark { fill: none; stroke: #14304a; stroke-width: 2.600; stroke-linecap: round; stroke-linejoin: round; }
+.lantern .flame { fill: #fff6cf; stroke: none; transform-origin: 24px 38px; animation: burn .9s ease-in-out infinite alternate; }
+@keyframes burn { from { transform: scale(.9, .88); } to { transform: scale(1.050, 1.120); } }
+.lantern .flow { stroke: #135a86; stroke-width: 2.200; animation: flow 1.600s linear infinite; }
+@keyframes flow { to { transform: translateX(-16px); } }
+.lampglow { position: absolute; z-index: -1; top: 0; left: 50%; width: 130px; height: 130px; margin: -8px 0 0 -65px; border-radius: 50%; background: radial-gradient(circle, var(--cast), transparent 68%); opacity: .55; }
+li[data-kind='work'] { --fill: url(#paper-work); --cast: #74e6ee; } li[data-kind='done'] { --fill: url(#paper-done); --cast: #ffdf92; } li[data-kind='need'] { --fill: url(#paper-need); --cast: #ff6a2c; }
+li[data-kind='need'] .lampglow { animation: call 1.800s ease-in-out infinite; } @keyframes call { 50% { opacity: 1; transform: scale(1.180); } }
+/* Work that finished a while ago burns low. */
+li[data-low] .lampglow { opacity: 0; } li[data-low] .shell { opacity: .8; } li[data-low] .lantern { filter: saturate(.55) brightness(.86); }
+.slip { position: relative; margin: 0 2px; padding: 9px 5px 6px; color: var(--inkText); text-align: center; background: var(--paper); border-radius: 2px; box-shadow: 0 3px 6px rgb(0 0 0 / .28); transform: rotate(var(--lag, 0deg)); transform-origin: 50% 0; }
+.slip::before { content: ''; position: absolute; top: 3px; left: calc(50% - 2px); width: 4px; height: 4px; border-radius: 50%; background: #14162c; }
+.slip b { display: -webkit-box; overflow: hidden; font-size: 11.500px; font-weight: 600; line-height: 1.220; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow-wrap: anywhere; text-wrap: balance; }
+.slip small { display: block; margin-top: 2px; color: var(--inkSoft); font-size: 11px; font-variant-numeric: tabular-nums; }
+li[data-kind='need'] .slip { box-shadow: 0 0 0 1.500px var(--inkNeed), 0 3px 6px rgb(0 0 0 / .28); } li[data-kind='need'] small { color: var(--inkNeed); font-weight: 650; }
+/* A crowd gets smaller lanterns. */
+ul[data-crowd] li { padding-top: 16px; } ul[data-crowd] li:nth-child(even) { padding-top: 22px; }
+ul[data-crowd] .lantern { width: 34px; height: 45px; } ul[data-crowd] .slip { padding-inline: 3px; } ul[data-crowd] .slip b { font-size: 11px; }
+#note { position: relative; width: fit-content; max-width: 210px; margin: 20px auto 0; padding: 12px 14px 9px; color: var(--inkText); font-size: 12px; text-align: center; text-wrap: balance; background: var(--paper); border-radius: 2px; box-shadow: 0 3px 6px rgb(0 0 0 / .28); }
+#note::before { content: ''; position: absolute; z-index: -1; bottom: calc(100% - 6px); left: 50%; width: 1.500px; height: 36px; background: #14162c; }
+@media (max-width: 290px) { h1 { font-size: 17px; } ul { --most: 3; } }
+
+/* The full-size tab: the wide picture, with him on the right and the lanterns on the left. */
+#wisteriaRight { overflow: visible; }
+html:not([data-wide]) .wideOnly, [data-wide] .cloud:not(.wideOnly) { display: none; }
+.ripple { stroke: var(--disc); stroke-width: 2.200; stroke-linecap: round; opacity: .6; transform-box: fill-box; transform-origin: 50% 50%; animation: ripple 3s ease-in-out infinite alternate; }
+@keyframes ripple { from { transform: scaleX(.72); opacity: .35; } to { transform: scaleX(1.080); opacity: .7; } }
+[data-wide] header { min-height: 66px; padding: 9px 64px 16px 26px; column-gap: 14px; } [data-wide] h1 { font-size: 26px; } [data-wide] #earlier { font-size: 14px; }
+[data-wide] header > #pick { top: 12px; right: 20px; }
+[data-wide] #scenes { position: absolute; top: 72px; right: 14px; margin: 0; }
+[data-wide] ul { --most: 4; grid-template-columns: repeat(min(var(--count, 1), var(--most)), minmax(0, 128px)); width: 47vw; justify-content: start; gap: 0 10px; max-height: calc(100vh - 90px); padding: 0 12px 22px 26px; }
+[data-wide] .lantern { width: 66px; height: 88px; } [data-wide] .lampglow { width: 180px; height: 180px; margin: -12px 0 0 -90px; }
+[data-wide] .slip { padding: 11px 8px 8px; } [data-wide] .slip b { font-size: 13.500px; } [data-wide] .slip small { font-size: 12.500px; }
+[data-wide] ul[data-crowd] .lantern { width: 48px; height: 64px; } [data-wide] ul[data-crowd] .slip b { font-size: 12.500px; }
+[data-wide] #note { margin-left: 40px; font-size: 14px; max-width: 250px; }
+@media (max-width: 900px) { [data-wide] ul { --most: 3; } }
+@media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } }

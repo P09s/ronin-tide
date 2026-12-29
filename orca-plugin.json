@@ -1,0 +1,123 @@
+{
+  "manifestVersion": 2,
+  "id": "ronin-tide",
+  "name": "Ronin Tide",
+  "version": "0.4.1",
+  "description": "Water, Flame and Wisteria themes with moving scenery, crest file icons, and a sidebar swordsman whose lanterns follow your agents.",
+  "author": {
+    "name": "P09s",
+    "url": "https://github.com/P09s"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/P09s/ronin-tide",
+  "homepage": "https://github.com/P09s/ronin-tide",
+  "engines": {
+    "orca": ">=1.4.274"
+  },
+  "execution": "sandboxed-ui",
+  "pluginApi": 1,
+  "contributes": {
+    "themes": [
+      {
+        "id": "ronin-tide-water",
+        "title": "Ronin Tide Water",
+        "path": "themes/water.json"
+      },
+      {
+        "id": "ronin-tide-flame",
+        "title": "Ronin Tide Flame",
+        "path": "themes/flame.json"
+      },
+      {
+        "id": "ronin-tide-wisteria",
+        "title": "Ronin Tide Wisteria",
+        "path": "themes/wisteria.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "ronin-tide-water",
+        "title": "Ronin Tide Water",
+        "path": "terminal/water.json"
+      },
+      {
+        "id": "ronin-tide-flame",
+        "title": "Ronin Tide Flame",
+        "path": "terminal/flame.json"
+      },
+      {
+        "id": "ronin-tide-wisteria",
+        "title": "Ronin Tide Wisteria",
+        "path": "terminal/wisteria.json"
+      }
+    ],
+    "panels": [
+      {
+        "id": "ronin-tide",
+        "title": "Ronin Tide",
+        "icon": {
+          "path": "M2 11C6 9 9 5 12 3c3 2 6 6 10 8-6 3-14 3-20 0zM3 17c2-2 4-2 6 0s4 2 6 0 4-2 6 0M6 21c2-1.500 4-1.500 6 0s4 1.500 6 0",
+          "viewBox": "0 0 24 24",
+          "mode": "stroke"
+        },
+        "entry": "panel/index.html",
+        "ui": "html"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "ronin-tide-crests",
+        "title": "Ronin Tide Crests",
+        "path": "icons/theme.json"
+      }
+    ],
+    "customEditors": [
+      {
+        "id": "ronin-tide-stage",
+        "title": "Ronin Tide",
+        "extensions": [
+          ".ronin"
+        ],
+        "entry": "panel/index.html"
+      }
+    ],
+    "newFiles": [
+      {
+        "id": "ronin-tide-stage",
+        "title": "Ronin Tide scene",
+        "extension": ".ronin",
+        "template": "stage/scene.ronin"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "agent:read"
+    },
+    {
+      "kind": "workspace:read"
+    }
+  ],
+  "icon": "assets/icon.webp",
+  "cover": {
+    "path": "assets/cover.webp",
+    "alt": "A swordsman in a straw hat stands by a moonlit lake, water coiling round him, with paper lanterns hung on the left"
+  },
+  "screenshots": [
+    {
+      "path": "screenshots/sidebar.webp",
+      "alt": "The swordsman panel in Water, Flame and Wisteria, with a lantern for each agent",
+      "caption": "He dresses for your theme"
+    },
+    {
+      "path": "screenshots/flame-scene.webp",
+      "alt": "The full-size Flame scene with one lantern burning red",
+      "caption": "An agent needs you: the blade glows red"
+    },
+    {
+      "path": "screenshots/wisteria-scene.webp",
+      "alt": "The full-size Wisteria scene at sunrise with every lantern ticked",
+      "caption": "Work finished: sunrise"
+    }
+  ]
+}
