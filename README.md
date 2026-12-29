@@ -1,6 +1,8 @@
 # Ronin Tide
 
-Woodblock-print themes for [Orca](https://github.com/stablyai/orca), with a sidebar swordsman whose scene follows your agents.
+Anime samurai themes for [Orca](https://github.com/stablyai/orca), inspired by Demon Slayer and Jujutsu Kaisen and drawn like woodblock prints. A swordsman lives in your sidebar, and his scene follows your agents.
+
+Unofficial, with original art and an original character.
 
 ![The swordsman panel in Water, Flame and Wisteria](screenshots/sidebar.webp)
 
@@ -73,4 +75,4 @@ orca plugin dev watch .
 
 ## Licence
 
-MIT. The character, artwork and code are original and were made for this plugin. It is not affiliated with Orca or with any anime or manga.
+MIT. The character, artwork and code are original and were made for this plugin. It is a fan-made theme, not affiliated with or endorsed by Orca, Demon Slayer, Jujutsu Kaisen or their owners.
